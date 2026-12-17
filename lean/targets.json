@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010902-AA97-SmallestNonThreeChoosableBipartiteGraphsHaveFourteenVertices",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e5aae42be3e2df25c856ff3e6a29d35c3965d6d8d17c8b020f49b3b49046877e",
+      "source": {
+        "revision": "f02c4703c6a26b6e429186ea2395f0dc73b6edcb",
+        "path": "README.md",
+        "sha256": "f092aef72e5505ae3b84729b45ad81c9dde39529071efc447bc089f3bf7c9af4",
+        "authors": [
+          "Paul Erdős",
+          "Arthur L. Rubin",
+          "Herbert Taylor"
+        ],
+        "locator": "Printed p. 129 (PDF p. 5), first sentence after the three-row table, which predicts that the minimum order for list size three is fourteen.",
+        "prior_credit": "Erdős, Rubin and Taylor gave the fourteen-vertex example. Hanson, MacGillivray and Toft proved the matching lower bound, giving the full equality in Theorem 2 and the discussion after its proof."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is $n(3)=14$? That is, is there a bipartite graph on $14$ vertices with an assignment of three-element lists from which no proper coloring can be chosen, while every bipartite graph on fewer than $14$ vertices is $3$-choosable?",
+          "title": "Erdős–Rubin–Taylor conjecture on the minimum order of a bipartite graph that fails three-list coloring",
+          "value": "The target records both the obstruction and the matching universal lower bound at list size three."
+        },
+        "zh": {
+          "statement": "是否有 $n(3)=14$？也就是说，是否存在一个有 $14$ 个顶点的二分图，它有一种三元素列表分配使正常着色无法选出，而每个顶点数少于 $14$ 的二分图都是 $3$-可列表着色的？",
+          "title": "Erdős–Rubin–Taylor 关于非三列表可着色二分图最少顶点数的猜想",
+          "value": "这个目标同时要求给出三元素列表的十四顶点反例，并证明所有更小的二分图对每种三元素列表分配都能正常着色。"
+        }
+      }
+    }
+  }
 }
